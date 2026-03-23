@@ -1,0 +1,105 @@
+:root {
+  --text: #000000;
+  --text-h: #000000;
+  --bg: #fff;
+  --border: #000;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eaedff;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Headings */
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
+
+/* Code */
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  padding: 4px 8px;
+  background: #f4f4f4;
+}
+
+input[type="text"],
+input[type="search"] {
+  border: 1px solid var(--border);
+  outline: none;
+  padding: 6px 10px;
+  font-family: var(--sans);
+}
+
+.filter-btn,
+.asc-btn,
+button {
+  color: #000;
+}
